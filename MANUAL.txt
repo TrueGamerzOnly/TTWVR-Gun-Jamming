@@ -1,0 +1,98 @@
+TTWVR Gun Jamming v1.0.2
+========================
+Worn guns jam in Tale of Two Realities VR (TTWVR) - and you clear them with your hands. Plus an optional add-on:
+clean and repair your guns by hand with real tools.
+By: TrueGamerzOnly
+
+
+REQUIREMENTS
+- Tale of Two Realities VR (TTWVR) 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller, hand and gun data,
+  so it is made for these exact TTWVR builds (any other version: it does nothing and says so in its log).
+- xNVSE (6.3 or newer).
+- JIP LN NVSE Plugin.
+- Optional, for the in-game settings page: The Mod Configuration Menu (MCM) + MCM Extender. Without them everything
+  works; settings are then in Data\config\TTWVRGunJam.ini.
+- Optional: ttw bulletshowsinslide (the stuck case shows in the ejection port), TTWVR Gunslinger (a jammed revolver
+  clicks instead of firing when you fan it).
+
+
+INSTALL
+Install with your mod manager and enable TTWVRGunJam.esp. Works on an existing save.
+The game's own flat-screen jams (with an animation that does not work in VR) are switched off - this mod replaces them.
+
+
+JAMS
+Guns at 75% condition or better never jam. Below that the chance rises to 1 in 10 shots at 0% (scaled by the MCM rate).
+- Slide / charging handle guns (pistols, rifles, SMGs): STOVEPIPE - the slide or bolt sticks part-way open. Rack it.
+- Bolt, lever and pump guns, one of two at random:
+  failure to eject - the trigger stays dead: work the action TWICE;
+  stuck bolt - the action will not open past part of its pull: yank it hard a few times.
+- Revolvers: the cylinder is stuck (click, no shot): swing the cylinder open and closed. Gate-loaded revolvers (the
+  .357): bring your other hand to the cylinder, squeeze grip to grab it and turn it by hand.
+- Break-actions, one of two at random: the action binds (hold the open button and yank the gun) or a spent shell sticks
+  in the barrel (open it and flick it out).
+- Energy weapons: cell contact fault - pop the cell out and back in.
+- Heavy weapons (minigun, gatling...): feed jam - take the ammo out and put it back.
+- Flamers and launchers never jam.
+
+
+CLEANING & REPAIR TOOLS (optional add-on - MCM switch "Cleaning & repair tools", on by default)
+With the add-on ON:
+- WEAPON REPAIR KITS no longer repair. Each one opens into 1 or 2 random items: a Gun Cleaning Spray, Toilet Paper, a
+  Toothbrush, a Cleaning Rod, a Gun Wrench, a Soldering Iron, Scrap Metal - or an ARMOUR REPAIR KIT.
+- The tools are Aid items: use one from the Pip-Boy and it goes into your free hand. To put it away: squeeze grip and
+  let go.
+With the add-on OFF: Weapon Repair Kits work as normal and the tools do nothing. Switching needs no reload.
+
+Fix, clean, then clear the bore - each step lifts your gun higher:
+1. REPAIR (up to 35%)
+   - Gun Wrench (bullet guns): hold the trigger with the jaw at the gun's action and turn your wrist - the ratchet
+     clicks. Uses Scrap Metal.
+   - Soldering Iron (energy weapons): hold the trigger with the tip on the gun - sparks fly. Uses a Fission Battery.
+     Reload it like a gun: holster your gun, hold your other hand's trigger (a battery appears) and push it into the
+     back of the iron's grip.
+2. CLEAN (up to 55%)
+   - Gun Cleaning Spray: hold the trigger to coat the gun in foam (10 uses - the meter on the can shows what is left).
+   - Toothbrush: scrub the foam off, back and forth. The more of the gun you coat and scrub, the more it improves.
+3. CLEAR THE BORE (up to 75% - only after steps 1 and 2, otherwise 15%)
+   - Toilet Paper: pinch the loose end with your gun hand and pull a square off.
+   - Cleaning Rod: put the square on the rod's tip, push the rod into the muzzle and draw it back out. The patch gets
+     dirty and falls off after a few passes - use a new square.
+Above 75%: a repair vendor, as always.
+Everything scales with your Repair skill (and its bonuses), Jury Rigging and Gun Nut.
+
+ARMOUR REPAIR KIT (Aid): repairs your worn body armour and your worn helmet or hat, each by 20% of its full condition
+at Repair 0, up to 40% at Repair 100 (+5% with Jury Rigging). If nothing worn needs it, you keep the kit.
+
+
+SETTINGS
+- MCM page "TTWVR Gun Jamming": jam rate (off - 3x), message when a gun jams, the cleaning & repair add-on.
+- NVSE\Plugins\TTWVRGunJam.ini: how jams feel and how the tools work (every value is explained in the file).
+
+
+KNOWN LIMITATIONS
+- One tool at a time, in the hand that does not hold the gun.
+- Flamers and launchers never jam (for now).
+- Tools for armour (a physical repair like the gun tools) are not in this version - the Armour Repair Kit stands in.
+
+
+BUG REPORTS
+Set bLogJam=1 in NVSE\Plugins\TTWVRGunJam.ini, reproduce the problem and attach
+Documents\My Games\FalloutNV\TTWVRGunJam.log (and TTWVRGunJamTools.log for the tools / repair kits).
+
+
+CHANGES
+- 1.0.7: works with TTWVR 1.3.1 hotfix 2 as well as 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.6: works with TTWVR 1.3.1 hotfix 1 as well as 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.5: works with TTWVR 1.3 hotfix 4 as well as 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.4: works with the new TTWVR 1.3 as well as 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.3: works with the new TTWVR 1.2 (Backpack update) as well as 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.2: works with the new TTWVR 1.1.9 as well as 1.1.8 and 1.1.7 (new plugin DLL only).
+- 1.0.1: works with TTWVR 1.1.8 ("TTWVR RT") as well as 1.1.7.
+- 1.0:   first release.
+
+
+CREDITS
+- The TTWVR team for Tale of Two Realities VR.
+- airblack, for the ttwvr-patch-kit tools that made TTWVR's internals readable.
+- xNVSE and JIP LN NVSE teams.
