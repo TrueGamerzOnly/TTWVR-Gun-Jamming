@@ -1,4 +1,4 @@
-TTWVR Gun Jamming v1.0.2
+TTWVR Gun Jamming v1.0.7
 ========================
 Worn guns jam in Tale of Two Realities VR (TTWVR) - and you clear them with your hands. Plus an optional add-on:
 clean and repair your guns by hand with real tools.
