@@ -6,7 +6,7 @@ By: TrueGamerzOnly
 
 
 REQUIREMENTS
-- Tale of Two Realities VR (TTWVR) 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller, hand and gun data,
+- Tale of Two Realities VR (TTWVR) 1.3.2 hotfix 5, 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2 (Backpack update), 1.1.9, 1.1.8 ("TTWVR RT") or 1.1.7. The mod reads TTWVR's controller, hand and gun data,
   so it is made for these exact TTWVR builds (any other version: it does nothing and says so in its log).
 - xNVSE (6.3 or newer).
 - JIP LN NVSE Plugin.
@@ -82,6 +82,7 @@ Documents\My Games\FalloutNV\TTWVRGunJam.log (and TTWVRGunJamTools.log for the t
 
 
 CHANGES
+- 1.0.8: works with TTWVR 1.3.2 hotfix 5 as well as 1.3.1 hotfix 2, 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
 - 1.0.7: works with TTWVR 1.3.1 hotfix 2 as well as 1.3.1 hotfix 1, 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
 - 1.0.6: works with TTWVR 1.3.1 hotfix 1 as well as 1.3 hotfix 4, 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
 - 1.0.5: works with TTWVR 1.3 hotfix 4 as well as 1.3, 1.2, 1.1.9, 1.1.8 and 1.1.7 (new plugin DLL only).
